@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Informes</title>
+    <link rel="stylesheet" href="../Css/style.css">
+</head>
+
+<body>
+
+    <nav class="container">
+        <a href="Home.html" class="logo">SISTEMA VENTAS</a>
+        <ul>
+            <li><a href="Home.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="ventas.html">Ventas</a></li>
+            <li><a href="dashboard-admin.html">Dashboard</a></li>
+            <li><a href="index.html" class="btn">Salir</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h1>Informes y Auditoría</h1>
+            <p>Seleccione el periodo para generar el reporte de gestión.</p>
+            <br>
+            <div class="dashboard-grid">
+                <div class="stat-card">
+                    <h3>Reporte Diario</h3>
+                    <button class="btn" style="width: 100%; margin-top: 1rem;">Generar PDF</button>
+                </div>
+                <div class="stat-card" style="border-left-color: var(--secondary);">
+                    <h3>Reporte Mensual</h3>
+                    <button class="btn" style="width: 100%; margin-top: 1rem;">Generar PDF</button>
+                </div>
+                <div class="stat-card" style="border-left-color: var(--success);">
+                    <h3>Inventario</h3>
+                    <button class="btn" style="width: 100%; margin-top: 1rem;">Generar PDF</button>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 2rem;">Ventas Recientes</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Venta</th>
+                        <th>Fecha</th>
+                        <th>Total</th>
+                        <th>Ver Detalle</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#V-1024</td>
+                        <td>2024-03-22</td>
+                        <td>$19,040</td>
+                        <td><button class="btn"
+                                style="padding: 0.4rem 0.8rem; background: var(--primary-light);">Ver</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+
+</html>

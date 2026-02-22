@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Sistema de Ventas</title>
+    <link rel="stylesheet" href="../Css/style.css">
+</head>
+
+<body>
+
+    <div class="login-wrapper">
+        <div class="login-container">
+            <a href="Home.html" class="logo"
+                style="display:block; margin-bottom: 1rem; text-decoration: none; font-weight: 700; font-size: 1.5rem; color: var(--primary);">SISTEMA
+                VENTAS</a>
+            <h2>Bienvenido</h2>
+
+            <form action="Home.html">
+                <div class="form-group">
+                    <label>Usuario</label>
+                    <input type="text" placeholder="Ingrese su usuario" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Contraseña</label>
+                    <input type="password" placeholder="Ingrese su contraseña" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Rol (Solo visual)</label>
+                    <select id="role-select">
+                        <option value="admin">Administrador</option>
+                        <option value="cajero">Cajero</option>
+                    </select>
+                </div>
+
+                <button type="submit">Entrar al Sistema</button>
+            </form>
+            <p style="margin-top: 1.5rem; font-size: 0.8rem;">Muestra para el informe universitario</p>
+        </div>
+    </div>
+</body>
+
+</html>

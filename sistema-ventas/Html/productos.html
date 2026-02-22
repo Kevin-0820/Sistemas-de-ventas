@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Productos</title>
+    <link rel="stylesheet" href="../Css/style.css">
+</head>
+
+<body>
+
+    <nav class="container">
+        <a href="Home.html" class="logo">SISTEMA VENTAS</a>
+        <ul>
+            <li><a href="Home.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="ventas.html">Ventas</a></li>
+            <li><a href="dashboard-admin.html">Dashboard</a></li>
+            <li><a href="index.html" class="btn">Salir</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                <h1>Gestión de Productos</h1>
+                <button class="btn">+ Nuevo Producto</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Unidad</th>
+                        <th>Precio Venta</th>
+                        <th>Stock</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tomate Chonto</td>
+                        <td>Verdura</td>
+                        <td>Kg</td>
+                        <td>$2,500</td>
+                        <td style="color: var(--primary); font-weight: 700;">45</td>
+                        <td><button class="btn"
+                                style="padding: 0.4rem 0.8rem; background: var(--primary-light);">Editar</button></td>
+                    </tr>
+                    <tr>
+                        <td>Lechuga Crespa</td>
+                        <td>Verdura</td>
+                        <td>Unidad</td>
+                        <td>$1,800</td>
+                        <td style="color: #ff6b6b; font-weight: 700;">8</td>
+                        <td><button class="btn"
+                                style="padding: 0.4rem 0.8rem; background: var(--primary-light);">Editar</button></td>
+                    </tr>
+                    <tr>
+                        <td>Naranja Valencia</td>
+                        <td>Fruta</td>
+                        <td>Docena</td>
+                        <td>$8,000</td>
+                        <td style="color: var(--primary); font-weight: 700;">120</td>
+                        <td><button class="btn"
+                                style="padding: 0.4rem 0.8rem; background: var(--primary-light);">Editar</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+
+</html>

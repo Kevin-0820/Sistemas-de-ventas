@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Administrador</title>
+    <link rel="stylesheet" href="../Css/style.css">
+</head>
+
+<body>
+
+    <nav class="container">
+        <a href="Home.html" class="logo">SISTEMA VENTAS (ADMIN)</a>
+        <ul>
+            <li><a href="Home.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="compras.html">Compras</a></li>
+            <li><a href="proveedores.html">Proveedores</a></li>
+            <li><a href="informes.html">Informes</a></li>
+            <li><a href="ventas.html">Ventas</a></li>
+            <li><a href="index.html" class="btn">Salir</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Panel de Control Administrador</h1>
+
+        <div class="dashboard-grid">
+            <div class="stat-card">
+                <h3>Ventas Totales</h3>
+                <p>$15,420.50</p>
+            </div>
+            <div class="stat-card" style="border-left-color: var(--success);">
+                <h3>Stock Bajo</h3>
+                <p>12 Productos</p>
+            </div>
+            <div class="stat-card" style="border-left-color: var(--secondary);">
+                <h3>Nuevos Clientes</h3>
+                <p>24 este mes</p>
+            </div>
+            <div class="stat-card" style="border-left-color: var(--primary-light);">
+                <h3>Pedidos Pendientes</h3>
+                <p>5 ordenes</p>
+            </div>
+        </div>
+
+        <section>
+            <h3>Actividad Reciente</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Acción</th>
+                        <th>Usuario</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2024-03-22</td>
+                        <td>Ajuste de inventario</td>
+                        <td>Admin_Kevin</td>
+                        <td style="color: var(--primary); font-weight: 600;">Completado</td>
+                    </tr>
+                    <tr>
+                        <td>2024-03-21</td>
+                        <td>Nueva compra proveedor</td>
+                        <td>Admin_Kevin</td>
+                        <td style="color: var(--primary); font-weight: 600;">Completado</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Módulo de Ventas</title>
+    <link rel="stylesheet" href="../Css/style.css">
+</head>
+
+<body>
+
+    <nav class="container">
+        <a href="Home.html" class="logo">SISTEMA VENTAS</a>
+        <ul>
+            <li><a href="Home.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="ventas.html">Ventas</a></li>
+            <li><a href="dashboard-admin.html">Dashboard</a></li>
+            <li><a href="index.html" class="btn">Salir</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem;">
+            <section>
+                <h1>Modulo de Ventas</h1>
+
+                <div class="form-group" style="flex-direction: row; gap: 1rem; align-items: flex-end;">
+                    <div style="flex-grow: 1;">
+                        <label>Buscar Producto</label>
+                        <input type="text" placeholder="Escriba nombre del producto..." style="width: 100%;">
+                    </div>
+                    <button class="btn">Agregar</button>
+                </div>
+
+                <h3 style="margin-top: 2rem;">Detalle de Venta</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Cantidad</th>
+                            <th>Precio</th>
+                            <th>Subtotal</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Naranja Valencia (Docena)</td>
+                            <td>2</td>
+                            <td>$8,000</td>
+                            <td>$16,000</td>
+                            <td><button class="btn" style="padding: 0.4rem 0.8rem; background: #ff6b6b;">X</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section>
+                <h3>Resumen de Pago</h3>
+                <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem;">
+                    <div style="display: flex; justify-content: space-between;">
+                        <span>Subtotal:</span>
+                        <strong>$16,000</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                        <span>IVA (19%):</span>
+                        <strong>$3,040</strong>
+                    </div>
+                    <hr style="border: 0; border-top: 1px solid #eee; margin: 0.5rem 0;">
+                    <div
+                        style="display: flex; justify-content: space-between; font-size: 1.25rem; color: var(--primary);">
+                        <span>Total:</span>
+                        <strong>$19,040</strong>
+                    </div>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-top: 2rem;">
+                    <button class="btn">Confirmar Venta</button>
+                    <button class="btn"
+                        style="background: var(--bg); color: var(--text); border: 1px solid #ddd;">Cancelar</button>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+
+</html>
